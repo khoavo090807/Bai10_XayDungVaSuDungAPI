@@ -1,0 +1,14 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace TaoAPI
+{
+    public class LoaiSPModel
+    {
+        [Required]
+        [MaxLength(10)]
+        public string LoaiId { get; set; } = string.Empty;
+        [Required]
+        [MaxLength(50)]
+        public string LoaiName { get; set; } = string.Empty;
+    }
+}
